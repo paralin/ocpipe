@@ -2,7 +2,7 @@
 
 This guide walks you through building and running a simple "Hello World" application using ocpipe (OpenCode Pipeline).
 
-**Repository:** https://github.com/s4wave/ocpipe
+**Repository:** https://github.com/paralin/ocpipe
 
 ## Prerequisites
 

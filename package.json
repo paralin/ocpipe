@@ -5,11 +5,11 @@
   "type": "module",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/s4wave/ocpipe.git"
+    "url": "git+https://github.com/paralin/ocpipe.git"
   },
-  "homepage": "https://github.com/s4wave/ocpipe",
+  "homepage": "https://github.com/paralin/ocpipe",
   "bugs": {
-    "url": "https://github.com/s4wave/ocpipe/issues"
+    "url": "https://github.com/paralin/ocpipe/issues"
   },
   "license": "MIT",
   "author": "s4wave",

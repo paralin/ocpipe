@@ -6,7 +6,7 @@
  * the query completes, giving it time to save session data to disk. The v2 API's close()
  * sends SIGTERM immediately, which kills the subprocess before it can persist.
  *
- * See: https://github.com/s4wave/ocpipe/issues/10
+ * See: https://github.com/paralin/ocpipe/issues/10
  * See: https://github.com/anthropics/claude-agent-sdk-typescript/issues/177
  */
 

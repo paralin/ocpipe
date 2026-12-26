@@ -6,7 +6,7 @@
  * session.close() sends SIGTERM to the subprocess — the concern is that this
  * may kill the process before it can persist session data to disk.
  *
- * See: https://github.com/s4wave/ocpipe/issues/10
+ * See: https://github.com/paralin/ocpipe/issues/10
  * See: https://github.com/anthropics/claude-agent-sdk-typescript/issues/177
  *
  * Test flow:

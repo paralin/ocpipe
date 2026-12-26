@@ -3,8 +3,11 @@
 <p align="center">Inspired by <a href="https://github.com/stanfordnlp/dspy">DSPy</a>.</p>
 <p align="center">
   <a href="https://www.npmjs.com/package/ocpipe"><img alt="npm" src="https://img.shields.io/npm/v/ocpipe?style=flat-square" /></a>
-  <a href="https://github.com/s4wave/ocpipe/actions"><img alt="Build status" src="https://img.shields.io/github/actions/workflow/status/s4wave/ocpipe/tests.yml?style=flat-square&branch=master" /></a>
+  <a href="https://github.com/paralin/ocpipe/actions"><img alt="Build status" src="https://img.shields.io/github/actions/workflow/status/paralin/ocpipe/tests.yml?style=flat-square&branch=master" /></a>
 </p>
+
+> **ocpipe is archived and no longer maintained.** The source stays available
+> here, and the published npm versions still install.
 
 ---
 

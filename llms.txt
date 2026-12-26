@@ -60,29 +60,29 @@ console.log(result.data.greeting)
 
 ## Docs
 
-- [Getting Started](https://github.com/s4wave/ocpipe/blob/master/GETTING_STARTED.md): Tutorial with examples for building hello world and extending with multiple modules
-- [Design](https://github.com/s4wave/ocpipe/blob/master/DESIGN.md): Architecture, core concepts, and advanced patterns
-- [README](https://github.com/s4wave/ocpipe/blob/master/README.md): Quick start and feature overview
+- [Getting Started](https://github.com/paralin/ocpipe/blob/master/GETTING_STARTED.md): Tutorial with examples for building hello world and extending with multiple modules
+- [Design](https://github.com/paralin/ocpipe/blob/master/DESIGN.md): Architecture, core concepts, and advanced patterns
+- [README](https://github.com/paralin/ocpipe/blob/master/README.md): Quick start and feature overview
 
 ## Source Files
 
-- [src/index.ts](https://github.com/s4wave/ocpipe/blob/master/src/index.ts): Main exports - signature, field, module, Pipeline, Predict, state helpers, parsing utilities
-- [src/signature.ts](https://github.com/s4wave/ocpipe/blob/master/src/signature.ts): Signature definition and field helpers using Zod
-- [src/module.ts](https://github.com/s4wave/ocpipe/blob/master/src/module.ts): Module, SignatureModule, and simple module() factory
-- [src/pipeline.ts](https://github.com/s4wave/ocpipe/blob/master/src/pipeline.ts): Pipeline orchestrator with checkpointing, retries, and sub-pipelines
-- [src/predict.ts](https://github.com/s4wave/ocpipe/blob/master/src/predict.ts): Predict class - prompt generation, LLM execution, response parsing, auto-correction
-- [src/types.ts](https://github.com/s4wave/ocpipe/blob/master/src/types.ts): TypeScript interfaces - ModelConfig, ExecutionContext, SignatureDef, PipelineConfig, etc.
-- [src/agent.ts](https://github.com/s4wave/ocpipe/blob/master/src/agent.ts): OpenCode CLI integration - runAgent(), session management
-- [src/parsing.ts](https://github.com/s4wave/ocpipe/blob/master/src/parsing.ts): JSON extraction, Zod validation, JSON Patch and jq-style correction
-- [src/state.ts](https://github.com/s4wave/ocpipe/blob/master/src/state.ts): State management - createBaseState(), createSessionId(), extendBaseState()
-- [src/testing.ts](https://github.com/s4wave/ocpipe/blob/master/src/testing.ts): MockAgentBackend, createMockContext(), generateMockOutputs() for unit testing
+- [src/index.ts](https://github.com/paralin/ocpipe/blob/master/src/index.ts): Main exports - signature, field, module, Pipeline, Predict, state helpers, parsing utilities
+- [src/signature.ts](https://github.com/paralin/ocpipe/blob/master/src/signature.ts): Signature definition and field helpers using Zod
+- [src/module.ts](https://github.com/paralin/ocpipe/blob/master/src/module.ts): Module, SignatureModule, and simple module() factory
+- [src/pipeline.ts](https://github.com/paralin/ocpipe/blob/master/src/pipeline.ts): Pipeline orchestrator with checkpointing, retries, and sub-pipelines
+- [src/predict.ts](https://github.com/paralin/ocpipe/blob/master/src/predict.ts): Predict class - prompt generation, LLM execution, response parsing, auto-correction
+- [src/types.ts](https://github.com/paralin/ocpipe/blob/master/src/types.ts): TypeScript interfaces - ModelConfig, ExecutionContext, SignatureDef, PipelineConfig, etc.
+- [src/agent.ts](https://github.com/paralin/ocpipe/blob/master/src/agent.ts): OpenCode CLI integration - runAgent(), session management
+- [src/parsing.ts](https://github.com/paralin/ocpipe/blob/master/src/parsing.ts): JSON extraction, Zod validation, JSON Patch and jq-style correction
+- [src/state.ts](https://github.com/paralin/ocpipe/blob/master/src/state.ts): State management - createBaseState(), createSessionId(), extendBaseState()
+- [src/testing.ts](https://github.com/paralin/ocpipe/blob/master/src/testing.ts): MockAgentBackend, createMockContext(), generateMockOutputs() for unit testing
 
 ## Examples
 
-- [example/index.ts](https://github.com/s4wave/ocpipe/blob/master/example/index.ts): Hello world pipeline runner
-- [example/signature.ts](https://github.com/s4wave/ocpipe/blob/master/example/signature.ts): Greet signature definition
-- [example/module.ts](https://github.com/s4wave/ocpipe/blob/master/example/module.ts): Greeter SignatureModule implementation
-- [example/correction.ts](https://github.com/s4wave/ocpipe/blob/master/example/correction.ts): Auto-correction demonstration
+- [example/index.ts](https://github.com/paralin/ocpipe/blob/master/example/index.ts): Hello world pipeline runner
+- [example/signature.ts](https://github.com/paralin/ocpipe/blob/master/example/signature.ts): Greet signature definition
+- [example/module.ts](https://github.com/paralin/ocpipe/blob/master/example/module.ts): Greeter SignatureModule implementation
+- [example/correction.ts](https://github.com/paralin/ocpipe/blob/master/example/correction.ts): Auto-correction demonstration
 
 ## Key Types
 
@@ -195,6 +195,6 @@ const result = await predictor.execute({ name: 'Test' }, ctx)
 
 ## Optional
 
-- [CONTRIBUTING.md](https://github.com/s4wave/ocpipe/blob/master/CONTRIBUTING.md): Development setup and contribution guidelines
-- [src/integration.test.ts](https://github.com/s4wave/ocpipe/blob/master/src/integration.test.ts): Integration tests showing real usage patterns
-- [src/parsing.test.ts](https://github.com/s4wave/ocpipe/blob/master/src/parsing.test.ts): Tests for JSON parsing and correction logic
+- [CONTRIBUTING.md](https://github.com/paralin/ocpipe/blob/master/CONTRIBUTING.md): Development setup and contribution guidelines
+- [src/integration.test.ts](https://github.com/paralin/ocpipe/blob/master/src/integration.test.ts): Integration tests showing real usage patterns
+- [src/parsing.test.ts](https://github.com/paralin/ocpipe/blob/master/src/parsing.test.ts): Tests for JSON parsing and correction logic
